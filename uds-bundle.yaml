@@ -9,7 +9,7 @@ metadata:
 packages:
   - name: uds-prereq-services
     repository: ghcr.io/sam-delap/uds-prereq-services
-    ref: 1.0.1
+    ref: 1.0.2
     optionalComponents:
       - metallb-config
       - cert-manager-config
