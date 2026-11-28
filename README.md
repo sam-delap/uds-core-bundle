@@ -51,6 +51,16 @@ on-by-default config components (`metallb-config` IPAddressPool/L2Advertisement,
 `optionalComponents`. In a UDS bundle, optional components are only deployed when listed
 under `optionalComponents`.
 
+The MetalLB address pool is a Zarf package variable (`METALLB_IP_RANGE`, package default
+`192.168.1.200-192.168.1.210`). This bundle sets it for the home network in
+`uds-config.yaml`:
+
+```yaml
+variables:
+  uds-prereq-services:
+    METALLB_IP_RANGE: 192.168.50.240-192.168.50.250
+```
+
 > **Policy exemptions:** MetalLB's `speaker` pods require privileged Pod Security; that
 > exemption is managed in the `uds-prereq-services` package. k3s
 > `local-path-provisioner` creates writable hostPath-backed PVs via short-lived
