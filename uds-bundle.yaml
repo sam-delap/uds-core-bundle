@@ -16,7 +16,7 @@ packages:
 
   - name: core-base
     repository: ghcr.io/defenseunicorns/packages/uds/core-base
-    ref: 1.17.2-upstream
+    ref: 1.18.0-upstream
     keylessVerification:
       certificateIdentityRegexp: ^https://github\.com/defenseunicorns/uds-core/\.github/workflows/publish\.yaml@refs/tags/v[0-9]+\.[0-9]+\.[0-9]+$
       certificateOIDCIssuer: https://token.actions.githubusercontent.com
@@ -56,7 +56,7 @@ packages:
 
   - name: core-identity-authorization
     repository: ghcr.io/defenseunicorns/packages/uds/core-identity-authorization
-    ref: 1.17.2-upstream
+    ref: 1.18.0-upstream
     keylessVerification:
       certificateIdentityRegexp: ^https://github\.com/defenseunicorns/uds-core/\.github/workflows/publish\.yaml@refs/tags/v[0-9]+\.[0-9]+\.[0-9]+$
       certificateOIDCIssuer: https://token.actions.githubusercontent.com
